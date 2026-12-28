@@ -110,6 +110,8 @@
 }
 
 .nav a {
+  display: block;
+  padding: 20px 20px 20px;
   font-size: 13px;
   font-weight: 600;
   color: #333;
@@ -118,8 +120,10 @@
 
 .nav a:hover {
   color: #669900;
+  background-color: #2c2a29;
   text-decoration: underline;
 }
+
 
 /* 메인 비주얼 */
 .hero {
@@ -479,6 +483,10 @@
 .footer-links .green {
   color: #00b050;
   font-weight: 700;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
 }
 
 .footer-btns {
