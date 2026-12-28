@@ -1,0 +1,501 @@
+@charset "utf-8";
+
+/* 공통 레이아웃 */
+.inner {
+  width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* 공통 버튼 */
+.btn {
+  display: inline-block;
+  padding: 8px 24px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-dark {
+  color: #333;
+  border-color: #333;
+}
+.btn-dark:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+.btn-light {
+  color: #fff;
+  border-color: #fff;
+}
+.btn-light:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+.btn-green {
+  background-color: #00704a;
+  border-color: #00704a;
+  color: #fff;
+}
+.btn-green:hover {
+  background-color: #00583a;
+}
+
+.btn-gold {
+  color: #b9813e;
+  border-color: #b9813e;
+}
+.btn-gold:hover {
+  background-color: #b9813e;
+  color: #fff;
+}
+
+/* 헤더 */
+.header {
+  background-color: #f6f5ef;
+  border-top: 2px solid #000;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.header .inner {
+  height: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 75px;
+}
+
+.header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.util-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+  color: #555;
+}
+
+.util-menu a:hover {
+  text-decoration: underline;
+}
+
+.search-btn {
+  width: 32px;
+  height: 32px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.nav ul {
+  display: flex;
+  gap: 32px;
+}
+
+.nav a {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  letter-spacing: 0.5px;
+}
+
+.nav a:hover {
+  color: #669900;
+  text-decoration: underline;
+}
+
+/* 메인 비주얼 */
+.hero {
+  background: url("../img/2023_disney2_top_bg.jpg") no-repeat center center / cover;
+  height: 646px;
+}
+
+.hero .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-text {
+  width: 380px;
+  padding-left: 20px;
+  text-align: center;
+}
+
+.hero-logo {
+  margin: 0 auto 30px;
+}
+
+.hero-drinks {
+  flex: 1;
+  height: 100%;
+  position: relative;
+}
+
+.hero-drinks img {
+  position: absolute;
+}
+
+.drink1 {
+  top: 70px;
+  left: 40px;
+  width: 240px;
+  z-index: 2;
+}
+
+.drink2 {
+  top: 40px;
+  left: 270px;
+  width: 230px;
+  z-index: 1;
+}
+
+.drink3 {
+  bottom: 40px;
+  right: 10px;
+  width: 240px;
+  z-index: 3;
+}
+
+/* 공지사항 & 프로모션 */
+.notice {
+  display: flex;
+  height: 62px;
+}
+
+.notice-left {
+  width: 50%;
+  background-color: #111;
+  color: #fff;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.notice-right {
+  width: 50%;
+  background-color: #f6f5ef;
+  color: #333;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.notice-box {
+  width: 550px;
+  height: 100%;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.notice-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.notice-text {
+  flex: 1;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.notice-plus img,
+.promo-btn img {
+  width: 36px;
+  height: 36px;
+}
+
+/* 스타벅스 리워드 */
+.rewards {
+  background-color: #1e3932;
+  color: #fff;
+  padding: 35px 0 45px;
+}
+
+.rewards .inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.rewards-logo {
+  width: 176px;
+  flex-shrink: 0;
+}
+
+.rewards-content {
+  flex: 1;
+}
+
+.rewards-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.rewards-top .title {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.rewards-top .desc {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.rewards-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.rewards-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.rewards-bottom .desc {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* 시즌 원두 (애니버서리 블렌드) */
+.anniversary {
+  background: url("../img/2023_autumn_promotion_bg.jpg") no-repeat center center / cover;
+  height: 573px;
+}
+
+.anniversary .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+}
+
+.anniversary-img img {
+  max-height: 460px;
+}
+
+.anniversary-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+/* 리저브 원두 */
+.reserve {
+  background: url("../img/230811_pc_reserve_bg.jpg") no-repeat center center / cover;
+  height: 400px;
+}
+
+.reserve .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+}
+
+.reserve-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+/* PICK YOUR FAVORITE */
+.favorite {
+  background: url("../img/230921_1_pc_pick_bg.jpg") no-repeat center center / cover fixed;
+  height: 800px;
+}
+
+.favorite .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.favorite-text {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.favorite-img {
+  width: 670px;
+}
+
+/* 리저브 매거진 */
+.magazine {
+  background: url("../img/reserve_bg_pc.png") no-repeat center center / cover;
+  height: 400px;
+}
+
+.magazine .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.magazine-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+/* 매장 찾기 */
+.store {
+  background: url("../img/store_bg.jpg") no-repeat center center / cover;
+  height: 400px;
+  overflow: hidden;
+}
+
+.store .inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.store-imgs {
+  position: relative;
+  width: 460px;
+  height: 100%;
+}
+
+.store-img1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 360px;
+  z-index: 1;
+}
+
+.store-img2 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 228px;
+  z-index: 2;
+}
+
+.store-text {
+  width: 420px;
+}
+
+.store-text .title {
+  font-size: 26px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.store-text .desc {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 28px;
+}
+
+.store-deco {
+  position: absolute;
+  right: -40px;
+  bottom: 0;
+  width: 230px;
+}
+
+/* 푸터 */
+.footer {
+  background-color: #2c2a29;
+  color: #fff;
+  padding: 50px 0 40px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.footer-menu {
+  display: flex;
+  gap: 70px;
+}
+
+.footer-menu dt {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.footer-menu dd {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 2;
+}
+
+.footer-menu dd a:hover {
+  text-decoration: underline;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  font-size: 12px;
+  color: #ccc;
+  margin-bottom: 24px;
+}
+
+.footer-links .green {
+  color: #00b050;
+  font-weight: 700;
+}
+
+.footer-btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.footer-btns .btn {
+  font-size: 12px;
+  padding: 6px 18px;
+}
+
+.copyright {
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+  line-height: 1.8;
+}
