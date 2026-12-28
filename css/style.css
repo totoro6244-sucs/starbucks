@@ -106,12 +106,15 @@
 
 .nav ul {
   display: flex;
-  gap: 32px;
+  gap: 0;
 }
 
 .nav a {
   display: block;
-  padding: 20px 20px 20px;
+  width: 145px;
+  padding: 20px 0;
+  text-align: center;
+  white-space: nowrap;
   font-size: 13px;
   font-weight: 600;
   color: #333;
