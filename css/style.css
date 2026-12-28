@@ -106,7 +106,7 @@
 
 .nav ul {
   display: flex;
-  gap: 0;
+  gap: 0px;
 }
 
 .nav a {
@@ -161,23 +161,23 @@
 }
 
 .drink1 {
-  top: 70px;
-  left: 40px;
-  width: 240px;
+  top: 165px;
+  left: 20px;
+  width: 270px;
   z-index: 2;
 }
 
 .drink2 {
-  top: 40px;
-  left: 270px;
-  width: 230px;
+  top: 30px;
+  left: 245px;
+  width: 260px;
   z-index: 1;
 }
 
 .drink3 {
-  bottom: 40px;
-  right: 10px;
-  width: 240px;
+  bottom: 10px;
+  right: 0;
+  width: 270px;
   z-index: 3;
 }
 
@@ -310,6 +310,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 30px;
+  margin-right: 150px;
 }
 
 /* 리저브 원두 */
@@ -333,6 +334,20 @@
   gap: 28px;
 }
 
+.reserve-img {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.reserve-img img {
+  max-width: none;
+  width: auto;
+  margin-right: -200px;
+}
+
+
 /* PICK YOUR FAVORITE */
 .favorite {
   background: url("../img/230921_1_pc_pick_bg.jpg") no-repeat center center / cover fixed;
@@ -355,7 +370,8 @@
 }
 
 .favorite-img {
-  width: 670px;
+  width: 1200px;
+  margin: 50px;
 }
 
 /* 리저브 매거진 */
