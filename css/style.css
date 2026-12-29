@@ -156,8 +156,18 @@
   position: relative;
 }
 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
 .hero-drinks img {
   position: absolute;
+  opacity: 0;
 }
 
 .drink1 {
@@ -165,6 +175,7 @@
   left: 20px;
   width: 270px;
   z-index: 2;
+  animation: fadeIn 0.8s ease 0.3s forwards;
 }
 
 .drink2 {
@@ -172,6 +183,7 @@
   left: 245px;
   width: 260px;
   z-index: 1;
+  animation: fadeIn 0.8s ease 1.0s forwards;
 }
 
 .drink3 {
@@ -179,6 +191,7 @@
   right: 0;
   width: 270px;
   z-index: 3;
+  animation: fadeIn 0.8s ease 1.7s forwards;
 }
 
 /* 공지사항 & 프로모션 */
@@ -362,16 +375,21 @@
 }
 
 .favorite-text {
-  width: 360px;
+  width: 400px;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
   gap: 24px;
 }
 
+.fav-txt1,
+.fav-txt2 {
+  width: 100%;
+}
+
 .favorite-img {
-  width: 1200px;
-  margin: 50px;
+  width: 730px;
+  margin: 50px -40px 50px 50px;
 }
 
 /* 리저브 매거진 */
